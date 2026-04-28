@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "0a06553c-e231-4041-bb9d-042c52ae6908",
+      "username": "arver",
+      "passwordHash": "8723a4197e736674a806362992d865d47a0851666de8c97dc55a47a7867e2118",
+      "createdAt": 1777291066874
+    }
+  ],
+  "sessions": {
+    "0efc9cb4-ebe6-4a44-b0d2-4954685f2f90": "0a06553c-e231-4041-bb9d-042c52ae6908"
+  },
+  "anonUsage": {
+    "3776c5b8-ea71-497b-9f62-26721e875cfa": 3,
+    "a5942547-f780-431b-bb81-350d2cf0c64a": 3
+  }
+}
